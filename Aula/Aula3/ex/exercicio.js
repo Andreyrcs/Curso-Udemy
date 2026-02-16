@@ -1,0 +1,1 @@
+console.log('Meu nome é "Andrey Rodrigues". Estou apendendo JavaScript as', 10 , 'da Manhã')
